@@ -4,4 +4,4 @@ PyDigiKala is a Python Library that can fetch products and products data from Di
 
 ###Documentations
 
-[API](https://github.com/numb95/Pydigikala/wiki/Documentations/API)
+[API](https://github.com/numb95/Pydigikala/wiki/API)
